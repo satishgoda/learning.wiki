@@ -1,0 +1,7 @@
+.. contents::
+ :backlinks: top
+
+Algorithms
+==========
+
+* https://github.com/liuxinyu95/AlgoXY
