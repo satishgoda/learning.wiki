@@ -1,6 +1,17 @@
 .. contents::
   :backlinks: top
 
+
+2017, Mon. Jan 19
+================
+
+* https://en.wikipedia.org/wiki/JetBrains_MPS
+* https://www.youtube.com/user/JetBrainsTV
+* https://en.wikipedia.org/wiki/Language-oriented_programming
+* http://www.cse.dmu.ac.uk/~mward/martin/papers/middle-out-t.pdf
+* https://en.wikipedia.org/wiki/Structure_editor
+* http://www0.cs.ucl.ac.uk/staff/ucacwxe/lectures/GS04-0708/gandalf.pdf
+
 2017, Mon. Jan 16
 ================
 
