@@ -4,4 +4,5 @@
 Algorithms
 ==========
 
+* https://github.com/raywenderlich/swift-algorithm-club
 * https://github.com/liuxinyu95/AlgoXY
