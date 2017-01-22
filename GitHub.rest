@@ -1,8 +1,0 @@
-.. contents::
-  :backlinks: top
-
-Repo
-====
-
-* https://help.github.com/articles/about-pull-request-reviews/
-* https://developer.github.com/v3/repos/statuses
