@@ -1,0 +1,8 @@
+.. contents::
+  :backlinks: top
+
+* https://www.jstatsoft.org/article/view/v046i03
+* http://orgmode.org
+* https://www.emacswiki.org/emacs/OutlineMode
+* https://www.gnu.org/software/emacs/manual/html_node/emacs/Outline-Mode.html
+* http://orgmode.org/manual
