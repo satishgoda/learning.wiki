@@ -1,0 +1,9 @@
+.. contents::
+  :backlinks: top
+
+Credentials
+==========
+
+* https://help.github.com/articles/caching-your-github-password-in-git
+* https://git-scm.com/docs/git-credential-cache
+* https://git-scm.com/docs/gitcredentials
