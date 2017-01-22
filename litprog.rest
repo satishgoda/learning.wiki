@@ -6,3 +6,4 @@
 * https://www.emacswiki.org/emacs/OutlineMode
 * https://www.gnu.org/software/emacs/manual/html_node/emacs/Outline-Mode.html
 * http://orgmode.org/manual
+* https://gist.github.com/satishgoda/c6c38ac9a80065d3be5d06c31e397065
