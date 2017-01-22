@@ -1,0 +1,6 @@
+* https://www.gnu.org/software/emacs/manual/html_node/emacs/Hooks.html
+* http://www.cs.colorado.edu/~kena/classes/5448/f09/lectures/23-templatemethoditeratorco.pdf
+* https://en.wikipedia.org/wiki/Template_method_pattern
+* http://www.vincehuston.org/dp/template_method.html
+* https://sourcemaking.com/design_patterns/template_method
+* http://www.oodesign.com/template-method-pattern.html
