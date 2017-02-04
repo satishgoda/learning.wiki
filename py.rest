@@ -4,10 +4,29 @@
 Core
 ====
 
+py2
+++++
+
 * https://docs.python.org/2/reference/datamodel.html
 * https://docs.python.org/2/library/functions.html
-
-Modules and Packages
-===================
-
 * https://docs.python.org/2.7/tutorial/modules.html
+
+py3
++++
+
+* https://docs.python.org/3/library/pathlib.html
+
+Tools
+======
+
+ipython
++++++++
+
+* http://jupyter.org/
+* http://ipython.readthedocs.io/en/stable/interactive/magics.html
+* http://python.6.x6.nabble.com/IPython-User-ipython-notebook-how-to-display-image-not-from-pylab-td4497427.html
+
+pyzo
+++++
+
+* http://pyzo.org
