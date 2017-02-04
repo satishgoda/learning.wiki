@@ -1,0 +1,7 @@
+.. contents::
+  :backlinks: top
+
+SVG
+====
+
+* http://www.schepers.cc/svg/blendups/embedding.html
