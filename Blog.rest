@@ -1,6 +1,12 @@
 .. contents::
   :backlinks: top
 
+2017, Mon. Feb 06
+================
+
+* http://nb.bianp.net/sort/views
+* http://nixos.org/nix
+* https://www.packtpub.com/application-development/opencv-3-example-video
 
 2017, Mon. Jan 19
 ================
