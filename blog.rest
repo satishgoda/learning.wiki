@@ -7,6 +7,7 @@
 * http://nb.bianp.net/sort/views
 * http://nixos.org/nix
 * https://www.packtpub.com/application-development/opencv-3-example-video
+* https://www.oreilly.com/ideas/the-state-of-jupyter
 
 2017, Mon. Jan 19
 ================
