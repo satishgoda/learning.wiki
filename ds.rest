@@ -4,3 +4,11 @@
 Data Structures
 ==============
 
+Graphs
+++++++
+
+Graph Stream
+-------------
+
+* http://graphstream-project.org/doc/Tutorials/Getting-Started/
+* https://vimeo.com/26579183
