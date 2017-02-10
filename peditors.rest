@@ -1,0 +1,12 @@
+
+Vim
+====
+
+* http://stackoverflow.com/questions/28096360/go-back-and-return-to-same-location-in-file-listing-in-vim-netrw
+    
+    :help :Rex
+
+    :Rexplore    
+
+    :VExplore
+    
