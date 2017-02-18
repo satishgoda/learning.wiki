@@ -3,3 +3,4 @@
 * https://carreau.gitbooks.io/jupyter-book/content/notebook-extensions.html
 * http://mindtrove.info/4-ways-to-extend-jupyter-notebook
 * https://www.dataquest.io/blog/jupyter-notebook-tips-tricks-shortcuts
+* https://www.dataquest.io/blog/jupyter-notebook-tips-tricks-shortcuts
